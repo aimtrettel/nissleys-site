@@ -6,6 +6,7 @@ import BlogMain from '../components/BlogMain.vue'
 import ShopMain from '../components/ShopMain.vue'
 import HangmanMain from '../components/hangman/HangmanMain.vue'
 import HangmanGame from '../components/hangman/HangmanGame.vue'
+import LeaderboardMain from '../components/LeaderboardMain.vue'
 
 Vue.use(VueRouter)
 
@@ -39,6 +40,11 @@ const routes = [
     path: '/hangman/game',
     name: 'hangmanGame',
     component: HangmanGame
+  },
+  {
+    path: '/leaderboard',
+    name: 'leaderboard',
+    component: LeaderboardMain
   }
 ]
 

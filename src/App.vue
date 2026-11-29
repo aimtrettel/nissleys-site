@@ -37,11 +37,17 @@
         <v-btn text>
           <router-link to="/shop" style="color: var(--bg-color);">Shop</router-link>
         </v-btn>
+
+        <v-btn text>
+          <router-link to="/leaderboard" style="color: var(--bg-color);">Leaderboard</router-link>
+        </v-btn>
       </div>
     </v-app-bar>
 
     <v-main style="background-color: var(--bg-color)">
+      <v-spacer style="height: 75px;"></v-spacer>
       <router-view />
+      <v-spacer style="height: 75px;"></v-spacer>
     </v-main>
 
     <v-footer class="d-flex flex-column" style="background-color: var(--main-blue)">
@@ -66,9 +72,9 @@
           fab
           dark
           small
-          href="https://www.facebook.com/aimee.trettel"
+          href="https://github.com/aimtrettel"
           >
-            <v-icon dark>mdi-facebook</v-icon>
+            <v-icon dark>mdi-github</v-icon>
           </v-btn>
         </v-col>
 
@@ -78,7 +84,7 @@
           fab
           dark
           small
-          href="https://www.instagram.com/itsa_aimee/"
+          href="https://www.instagram.com/nissleys_faith/"
           >
             <v-icon dark>mdi-instagram</v-icon>
           </v-btn>
@@ -105,8 +111,5 @@ export default {
     --bg-color: #e6dcc0;
     --text-color: #091610;
     --highlight: #9aae79;
-  }
-  .testing {
-    color: var(--text-color);
   }
 </style>

@@ -16,8 +16,6 @@
           </h1>
         </v-col>
       </v-row>
-      <v-container style="height: 1500px;">
-      </v-container>
     </v-container>
   </template>
   
