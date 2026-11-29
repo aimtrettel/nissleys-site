@@ -13,6 +13,7 @@ RUN npm install -g serve
 
 # Copy the rest of project files into this image
 COPY . .
+RUN npm run build
 
 # Expose application port
 EXPOSE 80
