@@ -189,13 +189,13 @@ var STORAGE_KEY = 'workout-challenge-v1';
 // Database rules, not in this config. Until you paste a real config,
 // the page falls back to saving in this browser only.
 var FIREBASE_CONFIG = {
-  apiKey: 'YOUR_API_KEY',
-  authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
-  databaseURL: 'https://YOUR_PROJECT_ID-default-rtdb.firebaseio.com',
-  projectId: 'YOUR_PROJECT_ID',
-  storageBucket: 'YOUR_PROJECT_ID.appspot.com',
-  messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-  appId: 'YOUR_APP_ID'
+  apiKey: "AIzaSyCBLh0wkSzEVy0q09XW8oJeXSf3DETblKs",
+  authDomain: "workout-leaderboard-4dce3.firebaseapp.com",
+  databaseURL: "https://workout-leaderboard-4dce3-default-rtdb.firebaseio.com",
+  projectId: "workout-leaderboard-4dce3",
+  storageBucket: "workout-leaderboard-4dce3.firebasestorage.app",
+  messagingSenderId: "558114927980",
+  appId: "1:558114927980:web:0c2dbde91cb647de15af49"
 };
 
 var FIREBASE_CONFIGURED = FIREBASE_CONFIG.apiKey !== 'YOUR_API_KEY';
